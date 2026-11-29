@@ -18,7 +18,6 @@
   <img src="https://img.shields.io/badge/Windows%2010%20IoT%20LTSC-000000?style=flat-square&logo=windows&logoColor=00C8FF" alt="Windows 10 IoT LTSC" />
   <img src="https://img.shields.io/badge/VS%20Code-000000?style=flat-square&logo=visualstudiocode&logoColor=00C8FF" alt="VS Code" />
   <img src="https://img.shields.io/badge/Status%3A%20Locked%20In-000000?style=flat-square" alt="Status: Locked In" />
-  <img src="https://img.shields.io/badge/Vibes%3A%20Immaculate-000000?style=flat-square" alt="Vibes: Immaculate" />
 </p>
 
 
