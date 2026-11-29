@@ -32,6 +32,8 @@
 
 **What I aspire to:** Build cool things and hopefully work at <img src="https://img.shields.io/badge/NVIDIA-000000?style=flat-square&logo=nvidia&logoColor=76B900" /> someday :3
 
-**Tools I use:** Windows 10 IoT LTSC as my daily driver and workstation for studying, with VS Code and Fresh IDE for code.
+**Tools I use:** Windows 10 IoT LTSC as my daily driver and workstation for studying, with VS Code for code.
 
 **Interested in:** Game Development, AI, Computer Science & Hardware
+
+**What I like:** Coffee ☕, Cold Coffee ☕, Cold Latte ☕... 
