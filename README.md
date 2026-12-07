@@ -31,7 +31,7 @@
 
 **What I do:** Class 11 (PCM) student grinding for the engineering entrance exam, JEE (Joint Entrance Examination) 2028-29
 
-**What I aspire to:** Build cool things and hopefully work at <img src="https://img.shields.io/badge/NVIDIA-000000?style=flat-square&logo=nvidia&logoColor=4E8B5B" /> someday :3
+**What I aspire to:** Build cool things and hopefully work at NVIDIA someday :3
 
 **Daily Driver & Setup:** CachyOS (Niri + KDE Plasma 6) running Kitty & Fish shell, customized in dark monochrome & forest tones — with Zed and Neovim for code, and Obsidian for JEE notes.
 
