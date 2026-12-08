@@ -16,7 +16,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/CachyOS-000000?style=flat-square&logo=archlinux&logoColor=4E8B5B" alt="CachyOS" />
-  <img src="https://img.shields.io/badge/Niri%20%7C%20KDE-000000?style=flat-square&logo=kde&logoColor=4E8B5B" alt="Niri & KDE" />
+  <img src="https://img.shields.io/badge/Niri-000000?style=flat-square&logo=wayland&logoColor=4E8B5B" alt="Niri" />
   <img src="https://img.shields.io/badge/Kitty%20%2B%20Fish-000000?style=flat-square&logo=gnubash&logoColor=4E8B5B" alt="Kitty + Fish" />
   <img src="https://img.shields.io/badge/Zed-000000?style=flat-square&logo=zedindustries&logoColor=4E8B5B" alt="Zed" />
   <img src="https://img.shields.io/badge/Neovim-000000?style=flat-square&logo=neovim&logoColor=4E8B5B" alt="Neovim" />
@@ -33,7 +33,7 @@
 
 **What I aspire to:** Build cool things and hopefully work at NVIDIA someday :3
 
-**Daily Driver & Setup:** CachyOS (Niri + KDE Plasma 6) running Kitty & Fish shell, customized in dark monochrome & forest tones — with Zed and Neovim for code, and Obsidian for JEE notes.
+**Daily Driver & Setup:** CachyOS (Niri) running Kitty & Fish shell, customized in dark monochrome & forest tones — with Zed and Neovim for code, and Obsidian for JEE notes.
 
 **Interested in:** Game Development, Linux Ricing, AI, Computer Science & Hardware
 
